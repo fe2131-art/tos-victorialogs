@@ -1,0 +1,138 @@
+# ============================================================
+# Multilingual file for the VictoriaLogs TOS 7 Docker application.
+# File name MUST be: victorialogs.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+
+[zh-cn]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs 是在您的 TerraMaster NAS 单个容器中运行的日志数据库，提供日志摄取、LogsQL 搜索和 vmui Web 界面，基于官方 victoriametrics/victoria-logs Docker Hub 镜像打包（Apache-2.0）。无需外部数据库；日志保存在应用数据文件夹中并保留 30 天。需要 Vector、Fluent Bit 或 Alloy 等日志发送工具将日志发送进来。没有身份验证：任何能访问此端口的人都可以通过未加密的 HTTP 读取、摄取和删除日志，因此仅在可信局域网中使用，切勿暴露到互联网。首次下载约 14 MB。"
+
+[zh-hk]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs 是在您的 TerraMaster NAS 單個容器中運行的日誌資料庫，提供日誌攝取、LogsQL 搜尋和 vmui Web 介面，基於官方 victoriametrics/victoria-logs Docker Hub 映像打包（Apache-2.0）。無需外部資料庫；日誌保存在應用程式資料夾中並保留 30 天。需要 Vector、Fluent Bit 或 Alloy 等日誌傳送工具將日誌傳送進來。沒有身份驗證：任何能存取此連接埠的人都可以透過未加密的 HTTP 讀取、攝取和刪除日誌，因此僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 14 MB。"
+
+[en-us]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs is a log database with log ingestion, LogsQL search and the vmui web UI in a single container on your TerraMaster NAS, packaged from the official victoriametrics/victoria-logs Docker Hub image (Apache-2.0). No external database is needed; logs stay in the app data folder and are kept for 30 days. A log shipper such as Vector, Fluent Bit or Alloy is needed to send logs in. There is no authentication: anyone who can reach this port can read, ingest and delete logs over unencrypted HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 14 MB."
+
+[ko-kr]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs는 TerraMaster NAS의 단일 컨테이너에서 실행되는 로그 데이터베이스로 로그 수집, LogsQL 검색, vmui 웹 UI를 제공하며 공식 victoriametrics/victoria-logs Docker Hub 이미지(Apache-2.0)로 패키징되었습니다. 외부 데이터베이스가 필요 없으며 로그는 앱 데이터 폴더에 저장되어 30일 동안 보관됩니다. 로그를 보내려면 Vector, Fluent Bit, Alloy 같은 로그 수집기가 필요합니다. 인증이 없습니다. 이 포트에 접근할 수 있는 누구나 암호화되지 않은 HTTP로 로그를 읽고 수집하고 삭제할 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 14 MB."
+
+[ja-jp]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs は TerraMaster NAS の単一コンテナで動作するログデータベースで、ログ取り込み・LogsQL 検索・vmui Web UI を備え、公式 victoriametrics/victoria-logs Docker Hub イメージ（Apache-2.0）からパッケージングされています。外部データベースは不要で、ログはアプリデータフォルダに保存され30日間保持されます。ログを送るには Vector、Fluent Bit、Alloy などのログシッパーが別途必要です。認証はありません。このポートに到達できる人は誰でも暗号化なしの HTTP でログの読み取り・取り込み・削除ができるため、信頼できる LAN のみで使い、インターネットに公開しないでください。初回ダウンロード約 14 MB。"
+
+[de-de]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs ist eine Log-Datenbank mit Log-Ingestion, LogsQL-Suche und der vmui-Weboberfläche in einem einzigen Container auf Ihrem TerraMaster NAS, gepackt aus dem offiziellen victoriametrics/victoria-logs Docker Hub Image (Apache-2.0). Keine externe Datenbank nötig; Logs bleiben im App-Datenordner und werden 30 Tage aufbewahrt. Ein Log-Shipper wie Vector, Fluent Bit oder Alloy ist nötig, um Logs einzusenden. Es gibt keine Authentifizierung: Jeder, der diesen Port erreichen kann, kann Logs über unverschlüsseltes HTTP lesen, einsenden und löschen, nutzen Sie es daher nur im vertrauenswürdigen LAN und stellen Sie es niemals ins Internet. Erster Download ca. 14 MB."
+
+[fr-fr]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs est une base de données de journaux avec ingestion de journaux, recherche LogsQL et interface web vmui dans un seul conteneur sur votre NAS TerraMaster, emballée depuis l'image officielle victoriametrics/victoria-logs de Docker Hub (Apache-2.0). Aucune base de données externe n'est nécessaire ; les journaux restent dans le dossier de données de l'application et sont conservés 30 jours. Un expéditeur de journaux tel que Vector, Fluent Bit ou Alloy est nécessaire pour envoyer les journaux. Il n'y a aucune authentification : quiconque peut atteindre ce port peut lire, ingérer et supprimer des journaux en HTTP non chiffré, utilisez-la donc uniquement sur un LAN de confiance et ne l'exposez jamais à internet. Premier téléchargement environ 14 Mo."
+
+[it-it]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs è un database di log con ingestione dei log, ricerca LogsQL e interfaccia web vmui in un singolo container sul tuo NAS TerraMaster, pacchettizzato dall'immagine ufficiale victoriametrics/victoria-logs di Docker Hub (Apache-2.0). Nessun database esterno è necessario; i log restano nella cartella dati dell'app e vengono conservati per 30 giorni. Per inviare i log serve un log shipper come Vector, Fluent Bit o Alloy. Non c'è autenticazione: chiunque possa raggiungere questa porta può leggere, ingerire ed eliminare log tramite HTTP non cifrato, quindi usala solo su una LAN fidata e non esporla mai a internet. Primo download circa 14 MB."
+
+[es-es]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs es una base de datos de registros con ingesta de registros, búsqueda LogsQL e interfaz web vmui en un solo contenedor en tu NAS TerraMaster, empaquetada desde la imagen oficial victoriametrics/victoria-logs de Docker Hub (Apache-2.0). No se necesita base de datos externa; los registros permanecen en la carpeta de datos de la app y se conservan durante 30 días. Se necesita un enviador de registros como Vector, Fluent Bit o Alloy para enviar los registros. No hay autenticación: cualquiera que pueda llegar a este puerto puede leer, ingerir y eliminar registros por HTTP sin cifrar, así que úsala solo en una LAN de confianza y nunca la expongas a internet. Primera descarga unos 14 MB."
+
+[hu-hu]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "A VictoriaLogs naplóadatbázis naplóbefogadással, LogsQL kereséssel és vmui webes felülettel, egyetlen konténerben a TerraMaster NAS-on, a hivatalos victoriametrics/victoria-logs Docker Hub képből csomagolva (Apache-2.0). Nincs szükség külső adatbázisra; a naplók az alkalmazás adatkönyvtárában maradnak és 30 napig őrződnek meg. A naplók beküldéséhez naplóküldőre van szükség, például Vector, Fluent Bit vagy Alloy. Nincs hitelesítés: bárki, aki eléri ezt a portot, titkosítatlan HTTP-n keresztül olvashat, küldhet be és törölhet naplókat, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés kb. 14 MB."
+
+[pl-pl]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs to baza danych logów z przyjmowaniem logów, wyszukiwaniem LogsQL i interfejsem webowym vmui w jednym kontenerze na Twoim NAS-ie TerraMaster, spakowana z oficjalnego obrazu victoriametrics/victoria-logs z Docker Hub (Apache-2.0). Zewnętrzna baza danych nie jest potrzebna; logi pozostają w folderze danych aplikacji i są przechowywane przez 30 dni. Do wysyłania logów potrzebny jest shipper logów, taki jak Vector, Fluent Bit lub Alloy. Nie ma uwierzytelniania: każdy, kto może połączyć się z tym portem, może czytać, przyjmować i usuwać logi przez niezaszyfrowane HTTP, więc używaj jej tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Pierwsze pobranie ok. 14 MB."
+
+[tr-tr]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs, TerraMaster NAS'ınızda tek bir kapsayıcıda günlük alımı, LogsQL arama ve vmui web arayüzü sunan bir günlük veritabanıdır; resmi victoriametrics/victoria-logs Docker Hub görüntüsünden paketlenmiştir (Apache-2.0). Harici veritabanı gerekmez; günlükler uygulama veri klasöründe kalır ve 30 gün saklanır. Günlük göndermek için Vector, Fluent Bit veya Alloy gibi bir günlük göndericisi gerekir. Kimlik doğrulama yoktur: bu bağlantı noktasına ulaşabilen herkes şifresiz HTTP üzerinden günlükleri okuyabilir, gönderebilir ve silebilir, bu yüzden yalnızca güvenilir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 14 MB."
+
+[ru-ru]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs — база данных логов с приёмом логов, поиском LogsQL и веб-интерфейсом vmui в одном контейнере на вашем NAS TerraMaster, упакованная из официального образа victoriametrics/victoria-logs с Docker Hub (Apache-2.0). Внешняя база данных не нужна; логи остаются в папке данных приложения и хранятся 30 дней. Для отправки логов нужен шиппер логов, например Vector, Fluent Bit или Alloy. Аутентификации нет: любой, кто может достичь этого порта, может читать, принимать и удалять логи по нешифрованному HTTP, поэтому используйте только в доверенной локальной сети и никогда не выставляйте в интернет. Первая загрузка около 14 МБ."
+
+[pt-pt]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "O VictoriaLogs é uma base de dados de registos com ingestão de registos, pesquisa LogsQL e interface web vmui num único contentor no seu NAS TerraMaster, empacotada a partir da imagem oficial victoriametrics/victoria-logs do Docker Hub (Apache-2.0). Não é necessária base de dados externa; os registos ficam na pasta de dados da aplicação e são mantidos durante 30 dias. É necessário um enviador de registos como Vector, Fluent Bit ou Alloy para enviar registos. Não há autenticação: qualquer pessoa que consiga alcançar esta porta pode ler, ingerir e eliminar registos por HTTP não cifrado, por isso use-a apenas numa LAN de confiança e nunca a exponha à internet. Primeira transferência cerca de 14 MB."
+
+[cs-cz]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs je databáze logů s příjmem logů, vyhledáváním LogsQL a webovým rozhraním vmui v jednom kontejneru na vašem NAS TerraMaster, zabalená z oficiálního obrazu victoriametrics/victoria-logs z Docker Hub (Apache-2.0). Externí databáze není potřeba; logy zůstávají ve složce dat aplikace a uchovávají se 30 dní. K odesílání logů je potřeba shipper logů, například Vector, Fluent Bit nebo Alloy. Není zde žádné ověření: kdokoli, kdo se dostane na tento port, může přes nešifrované HTTP logy číst, přijímat i mazat, používejte ji proto pouze v důvěryhodné LAN a nikdy ji nevystavujte do internetu. První stažení asi 14 MB."
+
+[da-dk]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs er en logdatabase med logindtagelse, LogsQL-søgning og vmui-webgrænseflade i én container på din TerraMaster NAS, pakket fra det officielle victoriametrics/victoria-logs Docker Hub-image (Apache-2.0). Ingen ekstern database er nødvendig; logs bliver i appens datamappe og opbevares i 30 dage. En logshipper som Vector, Fluent Bit eller Alloy er nødvendig for at sende logs ind. Der er ingen godkendelse: enhver, der kan nå denne port, kan læse, indtage og slette logs via ukrypteret HTTP, så brug den kun på et betroet LAN og udstil den aldrig på internettet. Første download ca. 14 MB."
+
+[nl-nl]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs is een logdatabase met logingestie, LogsQL-zoeken en de vmui-webinterface in één container op uw TerraMaster NAS, verpakt vanuit de officiële victoriametrics/victoria-logs Docker Hub-image (Apache-2.0). Geen externe database nodig; logs blijven in de gegevensmap van de app en worden 30 dagen bewaard. Een logshipper zoals Vector, Fluent Bit of Alloy is nodig om logs in te sturen. Er is geen authenticatie: iedereen die deze poort kan bereiken, kan via onversleutelde HTTP logs lezen, insturen en verwijderen, gebruik het daarom alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ca. 14 MB."
+
+[nb-no]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs er en loggdatabase med logginntak, LogsQL-søk og vmui-webgrensesnitt i én container på din TerraMaster NAS, pakket fra det offisielle victoriametrics/victoria-logs Docker Hub-imaget (Apache-2.0). Ingen ekstern database er nødvendig; logger blir i appens datamappe og oppbevares i 30 dager. En loggshipper som Vector, Fluent Bit eller Alloy er nødvendig for å sende inn logger. Det er ingen autentisering: enhver som kan nå denne porten, kan lese, ta inn og slette logger via ukryptert HTTP, så bruk den bare på et betrodd LAN og eksponer den aldri mot internett. Første nedlasting ca. 14 MB."
+
+[sv-se]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs är en loggdatabas med loggintag, LogsQL-sökning och vmui-webbgränssnitt i en enda container på din TerraMaster NAS, paketerad från den officiella victoriametrics/victoria-logs Docker Hub-imagen (Apache-2.0). Ingen extern databas behövs; loggar stannar i appens datamapp och sparas i 30 dagar. En loggshipper som Vector, Fluent Bit eller Alloy behövs för att skicka in loggar. Det finns ingen autentisering: alla som kan nå den här porten kan läsa, ta in och radera loggar via okrypterad HTTP, använd den därför endast på ett betrott LAN och exponera den aldrig mot internet. Första nedladdningen ca 14 MB."
+
+[el-gr]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "Το VictoriaLogs είναι μια βάση δεδομένων αρχείων καταγραφής με πρόσληψη logs, αναζήτηση LogsQL και διεπαφή web vmui σε ένα μόνο container στο TerraMaster NAS σας, συσκευασμένη από την επίσημη εικόνα victoriametrics/victoria-logs του Docker Hub (Apache-2.0). Δεν χρειάζεται εξωτερική βάση δεδομένων· τα logs παραμένουν στον φάκελο δεδομένων της εφαρμογής και διατηρούνται για 30 ημέρες. Για την αποστολή logs χρειάζεται ένας log shipper όπως Vector, Fluent Bit ή Alloy. Δεν υπάρχει πιστοποίηση: όποιος μπορεί να φτάσει σε αυτή τη θύρα μπορεί να διαβάσει, να προσλάβει και να διαγράψει logs μέσω μη κρυπτογραφημένου HTTP, οπότε χρησιμοποιήστε την μόνο σε αξιόπιστο LAN και μην την εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 14 MB."
+
+[ro-ro]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs este o bază de date de jurnale cu ingestie de jurnale, căutare LogsQL și interfață web vmui într-un singur container pe NAS-ul dvs. TerraMaster, împachetată din imaginea oficială victoriametrics/victoria-logs de pe Docker Hub (Apache-2.0). Nu este nevoie de o bază de date externă; jurnalele rămân în folderul de date al aplicației și sunt păstrate 30 de zile. Pentru a trimite jurnale este necesar un expeditor de jurnale precum Vector, Fluent Bit sau Alloy. Nu există autentificare: oricine poate ajunge la acest port poate citi, ingera și șterge jurnale prin HTTP necriptat, așa că folosiți-o doar într-un LAN de încredere și nu o expuneți niciodată la internet. Prima descărcare circa 14 MB."
+
+[th-th]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs คือฐานข้อมูลล็อกพร้อมการรับล็อก การค้นหา LogsQL และเว็บอินเทอร์เฟซ vmui ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ แพ็กจากอิมเมจทางการ victoriametrics/victoria-logs บน Docker Hub (Apache-2.0) ไม่ต้องใช้ฐานข้อมูลภายนอก ล็อกจะอยู่ในโฟลเดอร์ข้อมูลของแอปและเก็บไว้ 30 วัน ต้องใช้ตัวส่งล็อกเช่น Vector, Fluent Bit หรือ Alloy เพื่อส่งล็อกเข้ามา ไม่มีการยืนยันตัวตน: ใครก็ตามที่เข้าถึงพอร์ตนี้ได้สามารถอ่าน รับ และลบล็อกผ่าน HTTP ที่ไม่เข้ารหัสได้ จึงใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดสู่อินเทอร์เน็ตเด็ดขาด ดาวน์โหลดครั้งแรกประมาณ 14 MB"
+
+[vi-vn]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs là cơ sở dữ liệu nhật ký với khả năng tiếp nhận nhật ký, tìm kiếm LogsQL và giao diện web vmui trong một container duy nhất trên NAS TerraMaster của bạn, đóng gói từ image chính thức victoriametrics/victoria-logs trên Docker Hub (Apache-2.0). Không cần cơ sở dữ liệu bên ngoài; nhật ký nằm trong thư mục dữ liệu của ứng dụng và được giữ trong 30 ngày. Cần một trình gửi nhật ký như Vector, Fluent Bit hoặc Alloy để gửi nhật ký vào. Không có xác thực: bất kỳ ai có thể truy cập cổng này đều có thể đọc, tiếp nhận và xóa nhật ký qua HTTP không mã hóa, vì vậy chỉ dùng trong LAN đáng tin cậy và không bao giờ phơi ra internet. Lần tải đầu tiên khoảng 14 MB."
+
+[id-id]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs adalah basis data log dengan penerimaan log, pencarian LogsQL, dan antarmuka web vmui dalam satu kontainer di NAS TerraMaster Anda, dikemas dari image resmi victoriametrics/victoria-logs di Docker Hub (Apache-2.0). Tidak perlu basis data eksternal; log tetap berada di folder data aplikasi dan disimpan selama 30 hari. Pengirim log seperti Vector, Fluent Bit, atau Alloy diperlukan untuk mengirim log. Tidak ada autentikasi: siapa pun yang dapat mencapai port ini dapat membaca, menerima, dan menghapus log melalui HTTP tanpa enkripsi, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 14 MB."
+
+[ar-sa]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs هي قاعدة بيانات سجلات مع استيعاب السجلات وبحث LogsQL وواجهة ويب vmui في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُحزَّمة من صورة victoriametrics/victoria-logs الرسمية على Docker Hub (Apache-2.0). لا حاجة لقاعدة بيانات خارجية؛ تبقى السجلات في مجلد بيانات التطبيق وتُحفظ لمدة 30 يومًا. يلزم مُرسل سجلات مثل Vector أو Fluent Bit أو Alloy لإرسال السجلات. لا توجد مصادقة: يمكن لأي شخص يصل إلى هذا المنفذ قراءة السجلات واستيعابها وحذفها عبر HTTP غير مشفر، لذا استخدمها فقط على شبكة محلية موثوقة ولا تعرّضها للإنترنت أبدًا. التنزيل الأول حوالي 14 ميغابايت."
+
+[he-il]
+name = "VictoriaLogs"
+auth = "__PUBLISHER__"
+descript = "VictoriaLogs היא מסד נתוני לוגים עם קליטת לוגים, חיפוש LogsQL וממשק אינטרנט vmui בקונטיינר אחד על ה-NAS של TerraMaster, ארוזה מהתמונה הרשמית victoriametrics/victoria-logs ב-Docker Hub (Apache-2.0). אין צורך במסד נתונים חיצוני; הלוגים נשארים בתיקיית הנתונים של האפליקציה ונשמרים 30 יום. כדי לשלוח לוגים נדרש שולח לוגים כמו Vector, Fluent Bit או Alloy. אין אימות: כל מי שיכול להגיע לפורט זה יכול לקרוא, לקלוט ולמחוק לוגים דרך HTTP לא מוצפן, לכן השתמשו בה רק ברשת LAN מהימנה ולעולם אל תחשפו לאינטרנט. הורדה ראשונה כ-14 MB."

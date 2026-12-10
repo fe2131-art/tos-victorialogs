@@ -1,0 +1,99 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official VictoriaLogs image
+    # (victoriametrics/victoria-logs on Docker
+    # Hub, the plain community tag, not an
+    # -enterprise tag), version-pinned to the
+    # v1.55.0 tag for amd64 and arm64 (verified
+    # from the registry index), not latest.
+    # VictoriaLogs is a log database: log
+    # ingestion (JSON Lines, Elasticsearch bulk,
+    # syslog, OpenTelemetry and more), LogsQL
+    # search and the vmui web UI are all served
+    # from this one HTTP port in a single
+    # container, and no external database is
+    # needed (verified live). This is a different
+    # product from the VictoriaMetrics
+    # time-series database packaged earlier.
+    image: victoriametrics/victoria-logs:v1.55.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder is the storage
+      # directory: all ingested logs live here in
+      # per-day partitions. An empty folder is
+      # safe: first start creates the storage
+      # layout (verified live). Keep the folder
+      # private: logs can contain sensitive data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/victoria-logs-data
+    # HTTP port only (9428 inside the container,
+    # VictoriaLogs' own port): ingestion, LogsQL
+    # queries and the vmui web UI
+    # (/select/vmui/) are all served from this
+    # one port, so there is nothing else to
+    # publish. A log shipper such as Vector,
+    # Fluent Bit or Alloy is needed to send logs
+    # in (see the .lang, disclosed in all 26
+    # languages).
+    ports:
+      - "18213:9428"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field -- the image declares User 0
+    # and its entrypoint is the server binary
+    # itself, so it runs as root as upstream
+    # ships it and can write the TOS data folder
+    # as created (same shape as the
+    # VictoriaMetrics package).
+    # Command flags are upstream-documented
+    # package choices, disclosed in the .lang:
+    # -storageDataPath points storage at the
+    # mounted TOS data folder;
+    # -retentionPeriod=30d keeps 30 days of logs
+    # instead of the upstream 7-day default,
+    # which suits a NAS; and
+    # -retention.maxDiskUsagePercent=90 drops the
+    # oldest day partitions if the volume fills
+    # beyond 90%, so log ingestion cannot fill
+    # the NAS volume completely.
+    # No authentication is configured. The image
+    # is distroless (no shell or tools, only the
+    # server binary), so there is no entrypoint
+    # step that could generate a random
+    # -httpAuth password on first start, and a
+    # fixed packaged password would be a known
+    # secret. Anyone who can reach this port can
+    # therefore read, ingest and delete logs
+    # (and reach the /flags and /debug/pprof/
+    # endpoints, verified live) over plain HTTP
+    # -- trusted LAN only, never
+    # expose it to the internet (see the .lang,
+    # disclosed in all 26 languages; same shape
+    # as the Loki and VictoriaMetrics packages).
+    # No credential is packaged.
+    command:
+      - "-storageDataPath=/victoria-logs-data"
+      - "-retentionPeriod=30d"
+      - "-retention.maxDiskUsagePercent=90"
+    healthcheck:
+      # The image is distroless (no shell, curl or
+      # wget), but the server binary has a
+      # dedicated -healthcheck mode for exactly
+      # this case: it checks that the running
+      # process accepts connections at
+      # -httpListenAddr and exits non-zero if the
+      # check fails. Verified live: exit 0 against
+      # the running server, exit 1 against a wrong
+      # port.
+      test: ["CMD", "/victoria-logs-prod", "-healthcheck", "-httpListenAddr=127.0.0.1:9428"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18213
+    protocol: http
