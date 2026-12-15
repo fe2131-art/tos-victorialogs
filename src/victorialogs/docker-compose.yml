@@ -20,13 +20,13 @@ services:
     image: victoriametrics/victoria-logs:v1.55.0
     container_name: __APP_ID__
     restart: unless-stopped
+    # The TOS data folder is the storage
+    # directory: all ingested logs live here in
+    # per-day partitions. An empty folder is
+    # safe: first start creates the storage
+    # layout (verified live). Keep the folder
+    # private: logs can contain sensitive data.
     volumes:
-      # The TOS data folder is the storage
-      # directory: all ingested logs live here in
-      # per-day partitions. An empty folder is
-      # safe: first start creates the storage
-      # layout (verified live). Keep the folder
-      # private: logs can contain sensitive data.
       - /Volume1/DockerAppData/__APP_ID__/data:/victoria-logs-data
     # HTTP port only (9428 inside the container,
     # VictoriaLogs' own port): ingestion, LogsQL
@@ -41,12 +41,12 @@ services:
       - "18213:9428"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field -- the image declares User 0
-    # and its entrypoint is the server binary
-    # itself, so it runs as root as upstream
-    # ships it and can write the TOS data folder
-    # as created (same shape as the
-    # VictoriaMetrics package).
+    # V1 fix 2026-12-14: the image declares User 0
+    # (config.User "0", verified from the registry
+    # config blob) and its entrypoint is the server
+    # binary itself. Runs as 1000:1000; the TOS
+    # installer chowns the data folder to this user.
+    user: "1000:1000"
     # Command flags are upstream-documented
     # package choices, disclosed in the .lang:
     # -storageDataPath points storage at the
